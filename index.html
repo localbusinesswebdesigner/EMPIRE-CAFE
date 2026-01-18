@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empire Cafe | Davenport, Durban</title>
+    <meta name="description" content="Empire Cafe in Davenport, Durban - Serving delicious food and drinks with outdoor seating and curbside pickup options.">
+    <meta name="keywords" content="Empire Cafe, Davenport Durban, restaurant, fast food, drinks, outdoor seating, curbside pickup">
+    <meta name="author" content="Empire Cafe">
+    <meta property="og:title" content="Empire Cafe | Davenport, Durban">
+    <meta property="og:description" content="Serving delicious food and drinks with outdoor seating and curbside pickup options.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://empirecafedavenport.co.za">
+    <meta property="og:image" content="https://empirecafedavenport.co.za/images/og-image.jpg">
+    <meta property="og:site_name" content="Empire Cafe">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Empire Cafe | Davenport, Durban">
+    <meta name="twitter:description" content="Serving delicious food and drinks with outdoor seating and curbside pickup options.">
+    <meta name="twitter:image" content="https://empirecafedavenport.co.za/images/twitter-image.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #2c3e50;
+            --primary-dark: #1a252f;
+            --secondary: #e74c3c;
+            --accent: #f39c12;
+            --light: #f5f5f5;
+            --dark: #333;
+            --gray: #777;
+            --light-gray: #eee;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            color: var(--primary);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        
+        .logo span {
+            color: var(--secondary);
+        }
+        
+        .logo-subtitle {
+            font-family: 'Raleway', sans-serif;
+            font-size: 0.7rem;
+            color: var(--gray);
+            margin-top: -5px;
+            letter-spacing: 1px;
+        }
+        
+        /* Desktop Navigation */
+        .desktop-nav {
+            display: flex;
+        }
+        
+        .desktop-nav ul {
+            display: flex;
+            list-style: none;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+        
+        .desktop-nav ul li {
+            margin-left: 25px;
+        }
+        
+        .desktop-nav ul li a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s;
+            white-space: nowrap;
+        }
+        
+        .desktop-nav ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        /* Mobile Navigation Button */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+            padding: 5px;
+            z-index: 1001;
+        }
+        
+        /* Mobile Navigation */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: white;
+            z-index: 999;
+            padding-top: 80px;
+            text-align: center;
+            overflow-y: auto;
+        }
+        
+        .mobile-nav.active {
+            display: block;
+        }
+        
+        .mobile-nav ul {
+            list-style: none;
+            padding: 20px;
+        }
+        
+        .mobile-nav ul li {
+            margin: 15px 0;
+        }
+        
+        .mobile-nav ul li a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1.3rem;
+            padding: 10px;
+            display: block;
+            transition: all 0.3s;
+        }
+        
+        .mobile-nav ul li a:hover {
+            color: var(--secondary);
+            background-color: var(--light);
+            border-radius: 5px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin-bottom: 60px;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 50px;
+            transition: all 0.3s;
+            border: 2px solid var(--secondary);
+            margin-top: 20px;
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 60px 0;
+            width: 100%;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: 40px;
+            color: var(--primary);
+            position: relative;
+            padding: 0 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        /* About Section */
+        .about-section {
+            background-color: var(--light);
+        }
+        
+        .about-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .about-content {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .about-content h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .about-features {
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .about-feature {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+        }
+        
+        .about-feature i {
+            font-size: 2rem;
+            color: var(--secondary);
+            margin-bottom: 10px;
+        }
+        
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Menu Section */
+        .menu-category {
+            margin-bottom: 50px;
+        }
+        
+        .category-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.4rem, 3vw, 1.8rem);
+            color: var(--primary);
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light-gray);
+            padding: 0 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .category-title i {
+            color: var(--secondary);
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 0 10px;
+        }
+        
+        .menu-item {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: 100%;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .menu-item-img {
+            height: 200px;
+            width: 100%;
+            overflow: hidden;
+        }
+        
+        .menu-item-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .menu-item:hover .menu-item-img img {
+            transform: scale(1.05);
+        }
+        
+        .menu-item-content {
+            padding: 20px;
+        }
+        
+        .menu-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+            line-height: 1.3;
+        }
+        
+        .menu-item p {
+            color: var(--gray);
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        .price {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--secondary);
+        }
+        
+        /* Drinks Section */
+        .drinks-section {
+            background-color: var(--light);
+        }
+        
+        .drinks-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+        }
+        
+        .drinks-category {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .drinks-category h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light-gray);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .drinks-category h3 i {
+            color: var(--accent);
+        }
+        
+        .drinks-list {
+            list-style: none;
+        }
+        
+        .drinks-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .drinks-list li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Hours Section */
+        .hours-section {
+            background-color: var(--light);
+        }
+        
+        .hours-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 0 10px;
+        }
+        
+        .hours-card {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .hours-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .hours-list .day {
+            font-weight: 600;
+        }
+        
+        .hours-list .time {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        /* Location Section */
+        .location-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+            padding: 0 10px;
+        }
+        
+        .location-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .location-info h3 {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .contact-details {
+            list-style: none;
+            margin: 20px 0;
+        }
+        
+        .contact-details li {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .contact-details li i {
+            min-width: 30px;
+            color: var(--secondary);
+            font-size: 1.2rem;
+            padding-top: 3px;
+        }
+        
+        .service-features {
+            margin-top: 25px;
+        }
+        
+        .feature {
+            display: inline-block;
+            background-color: var(--light-gray);
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .map-placeholder {
+            flex: 1;
+            min-width: 300px;
+            height: 350px;
+            background-color: var(--light-gray);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+        
+        .map-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .map-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 50px 0 20px;
+            width: 100%;
+        }
+        
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+            padding: 0 10px;
+        }
+        
+        .footer-column h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+            width: 100%;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            /* Hide desktop nav, show mobile button */
+            .desktop-nav {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            /* Adjust header for mobile */
+            .header-container {
+                padding: 0 15px;
+            }
+            
+            .logo {
+                font-size: 1.6rem;
+            }
+            
+            /* Hero adjustments */
+            .hero {
+                padding: 60px 20px;
+                min-height: 50vh;
+                background-attachment: scroll;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            /* Section padding */
+            section {
+                padding: 40px 0;
+            }
+            
+            .section-title {
+                margin-bottom: 30px;
+            }
+            
+            /* Menu grid single column on mobile */
+            .menu-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            /* About section stack */
+            .about-container {
+                flex-direction: column;
+            }
+            
+            /* Drinks container stack */
+            .drinks-container {
+                flex-direction: column;
+            }
+            
+            /* Hours cards stack */
+            .hours-card {
+                min-width: 100%;
+            }
+            
+            /* Location container stack */
+            .location-container {
+                flex-direction: column;
+            }
+            
+            .location-info, .map-placeholder {
+                width: 100%;
+                min-width: 100%;
+            }
+            
+            /* Footer columns stack */
+            .footer-column {
+                min-width: 100%;
+                margin-bottom: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 50px 15px;
+                min-height: 40vh;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .cta-button {
+                padding: 10px 25px;
+                font-size: 0.9rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .category-title {
+                font-size: 1.3rem;
+            }
+            
+            .menu-item-content {
+                padding: 15px;
+            }
+            
+            .menu-item h3 {
+                font-size: 1.1rem;
+            }
+            
+            .hours-card, .drinks-category {
+                padding: 20px;
+            }
+            
+            .contact-details li {
+                font-size: 0.9rem;
+            }
+            
+            .feature {
+                font-size: 0.8rem;
+                padding: 6px 12px;
+                margin-right: 8px;
+                margin-bottom: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                EMPIRE <span>CAFE</span>
+                <div class="logo-subtitle">DAVENPORT, DURBAN</div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#drinks">Drinks</a></li>
+                    <li><a href="#hours">Hours</a></li>
+                    <li><a href="#location">Location</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#drinks">Drinks</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href="#location">Location</a></li>
+                <li style="margin-top: 30px;">
+                    <div class="social-links" style="justify-content: center;">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>EMPIRE CAFE</h1>
+                <p>Serving a wide variety of mouth-watering food and refreshing drinks in the heart of Davenport, Durban. Experience delicious meals that will leave you asking for more!</p>
+                <a href="#menu" class="cta-button">VIEW OUR MENU</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">ABOUT EMPIRE CAFE</h2>
+            
+            <div class="about-container">
+                <div class="about-content">
+                    <h3>Welcome to Empire Cafe</h3>
+                    <p>Empire Cafe is a vibrant restaurant situated in the city of Durban at Davenport. We pride ourselves on serving a wide variety of mouth-watering food and refreshing drinks that will leave you asking for more!</p>
+                    
+                    <p>Our mission is to provide exceptional dining experiences with quality food, excellent service, and a comfortable atmosphere for all our guests.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-utensils"></i>
+                            <h4>Quality Food</h4>
+                            <p>Delicious meals prepared with fresh ingredients</p>
+                        </div>
+                        
+                        <div class="about-feature">
+                            <i class="fas fa-wine-glass-alt"></i>
+                            <h4>Refreshing Drinks</h4>
+                            <p>Wide selection of beverages for every taste</p>
+                        </div>
+                        
+                        <div class="about-feature">
+                            <i class="fas fa-smile"></i>
+                            <h4>Great Service</h4>
+                            <p>Friendly staff dedicated to your satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Empire Cafe interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <h2 class="section-title">OUR FOOD MENU</h2>
+            
+            <!-- Burgers -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fas fa-hamburger"></i> BURGERS</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Classic Burger">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Empire Classic Burger</h3>
+                            <p>Juicy beef patty with lettuce, tomato, onion, and special sauce</p>
+                            <div class="price">R85</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chicken Burger">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Chicken Supreme Burger</h3>
+                            <p>Crispy chicken fillet with mayo, lettuce, and pickles</p>
+                            <div class="price">R75</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Vegetarian Burger">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Veggie Delight Burger</h3>
+                            <p>Plant-based patty with fresh vegetables and vegan mayo</p>
+                            <div class="price">R70</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pizzas -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fas fa-pizza-slice"></i> PIZZAS</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Margherita Pizza">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Classic Margherita</h3>
+                            <p>Fresh tomato sauce, mozzarella, and basil leaves</p>
+                            <div class="price">R95</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pepperoni Pizza">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Pepperoni Feast</h3>
+                            <p>Spicy pepperoni with mozzarella and tomato sauce</p>
+                            <div class="price">R110</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1593246049226-ded77bf90326?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="BBQ Chicken Pizza">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>BBQ Chicken Pizza</h3>
+                            <p>Grilled chicken, red onion, BBQ sauce, and mozzarella</p>
+                            <div class="price">R120</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Salads -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fas fa-leaf"></i> SALADS</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Caesar Salad">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Caesar Salad</h3>
+                            <p>Crisp romaine lettuce with croutons, parmesan, and Caesar dressing</p>
+                            <div class="price">R65</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Greek Salad">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Greek Salad</h3>
+                            <p>Fresh tomatoes, cucumber, olives, feta cheese, and olive oil</p>
+                            <div class="price">R70</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sides -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fas fa-french-fries"></i> SIDES</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="French Fries">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Crispy French Fries</h3>
+                            <p>Golden fries served with your choice of dipping sauce</p>
+                            <div class="price">R35</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Onion Rings">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Onion Rings</h3>
+                            <p>Crispy battered onion rings with dipping sauce</p>
+                            <div class="price">R40</div>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Garlic Bread">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Garlic Bread</h3>
+                            <p>Fresh bread with garlic butter and herbs</p>
+                            <div class="price">R30</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Drinks Section -->
+    <section id="drinks" class="drinks-section">
+        <div class="container">
+            <h2 class="section-title">DRINKS MENU</h2>
+            
+            <div class="drinks-container">
+                <!-- Hot Drinks -->
+                <div class="drinks-category">
+                    <h3><i class="fas fa-coffee"></i> HOT DRINKS</h3>
+                    <ul class="drinks-list">
+                        <li>
+                            <span>Coffee</span>
+                            <span class="price">R25</span>
+                        </li>
+                        <li>
+                            <span>Cappuccino</span>
+                            <span class="price">R35</span>
+                        </li>
+                        <li>
+                            <span>Latte</span>
+                            <span class="price">R35</span>
+                        </li>
+                        <li>
+                            <span>Espresso</span>
+                            <span class="price">R25</span>
+                        </li>
+                        <li>
+                            <span>Hot Chocolate</span>
+                            <span class="price">R30</span>
+                        </li>
+                        <li>
+                            <span>Tea (Various)</span>
+                            <span class="price">R25</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Cold Drinks -->
+                <div class="drinks-category">
+                    <h3><i class="fas fa-glass-whiskey"></i> COLD DRINKS</h3>
+                    <ul class="drinks-list">
+                        <li>
+                            <span>Soft Drinks (Coke, Fanta, Sprite)</span>
+                            <span class="price">R20</span>
+                        </li>
+                        <li>
+                            <span>Fresh Orange Juice</span>
+                            <span class="price">R30</span>
+                        </li>
+                        <li>
+                            <span>Apple Juice</span>
+                            <span class="price">R25</span>
+                        </li>
+                        <li>
+                            <span>Iced Coffee</span>
+                            <span class="price">R35</span>
+                        </li>
+                        <li>
+                            <span>Milkshakes (Choc/Van/Straw)</span>
+                            <span class="price">R40</span>
+                        </li>
+                        <li>
+                            <span>Mineral Water</span>
+                            <span class="price">R15</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Beers & Ciders -->
+                <div class="drinks-category">
+                    <h3><i class="fas fa-beer"></i> BEERS & CIDERS</h3>
+                    <ul class="drinks-list">
+                        <li>
+                            <span>Local Beer (500ml)</span>
+                            <span class="price">R35</span>
+                        </li>
+                        <li>
+                            <span>Imported Beer (330ml)</span>
+                            <span class="price">R45</span>
+                        </li>
+                        <li>
+                            <span>Cider (330ml)</span>
+                            <span class="price">R40</span>
+                        </li>
+                        <li>
+                            <span>Craft Beer</span>
+                            <span class="price">R55</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section id="hours" class="hours-section">
+        <div class="container">
+            <h2 class="section-title">OPENING HOURS</h2>
+            
+            <div class="hours-container">
+                <div class="hours-card">
+                    <h3>Regular Hours</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Monday - Thursday</span>
+                            <span class="time">8:00 AM - 10:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Friday</span>
+                            <span class="time">8:00 AM - 11:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Saturday</span>
+                            <span class="time">9:00 AM - 11:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Sunday</span>
+                            <span class="time">9:00 AM - 9:00 PM</span>
+                        </li>
+                    </ul>
+                    
+                    <div style="margin-top: 30px; padding: 15px; background-color: #fff8e1; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <p style="margin: 0; font-weight: 600; color: var(--primary);" id="openStatus">
+                            <i class="fas fa-clock" style="margin-right: 8px;"></i>
+                            Checking hours...
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="hours-card">
+                    <h3>Service Options</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Dine-In</span>
+                            <span class="time">Available</span>
+                        </li>
+                        <li>
+                            <span class="day">Outdoor Seating</span>
+                            <span class="time">Available</span>
+                        </li>
+                        <li>
+                            <span class="day">Curbside Pickup</span>
+                            <span class="time">Available</span>
+                        </li>
+                        <li>
+                            <span class="day">Takeaway</span>
+                            <span class="time">Available</span>
+                        </li>
+                    </ul>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">Best Times to Visit</h4>
+                        <p>For a quieter experience, visit during weekdays between 2-5 PM. Evenings and weekends are busier with a vibrant atmosphere.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location">
+        <div class="container">
+            <h2 class="section-title">FIND US</h2>
+            
+            <div class="location-container">
+                <div class="location-info">
+                    <h3>Visit Empire Cafe</h3>
+                    <p>Located in the heart of Davenport, Durban, Empire Cafe offers a comfortable dining experience with delicious food and drinks for everyone.</p>
+                    
+                    <ul class="contact-details">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>132 Helen Joseph, Davenport, Durban, South Africa</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+27 87 151 3159</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@empirecafedavenport.co.za</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-car"></i>
+                            <span>Easy access with ample parking available</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="service-features">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">Services & Features</h4>
+                        <div class="feature">Dine-In</div>
+                        <div class="feature">Outdoor Seating</div>
+                        <div class="feature">Curbside Pickup</div>
+                        <div class="feature">Takeaway</div>
+                        <div class="feature">Family Friendly</div>
+                        <div class="feature">Free WiFi</div>
+                    </div>
+                </div>
+                
+                <div class="map-placeholder">
+                    <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Davenport, Durban Location">
+                    <div class="map-overlay">
+                        <h3 style="margin: 0; font-size: 1.2rem;">132 Helen Joseph, Davenport</h3>
+                        <p style="margin: 5px 0 0;">Durban, South Africa</p>
+                        <a href="https://maps.google.com/?q=132+Helen+Joseph,+Davenport,+Durban,+South+Africa" target="_blank" style="color: var(--secondary); text-decoration: none; font-weight: 600; display: inline-block; margin-top: 10px;">
+                            <i class="fas fa-directions" style="margin-right: 8px;"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>EMPIRE CAFE</h3>
+                    <p>Serving delicious food and refreshing drinks in Davenport, Durban. Experience mouth-watering meals that will leave you asking for more!</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>QUICK LINKS</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Food Menu</a></li>
+                        <li><a href="#drinks">Drinks Menu</a></li>
+                        <li><a href="#hours">Opening Hours</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>CONTACT INFO</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 132 Helen Joseph, Davenport, Durban</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> +27 87 151 3159</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@empirecafedavenport.co.za</li>
+                        <li><i class="fas fa-clock" style="margin-right: 10px;"></i> Open 7 days a week</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>SERVICES</h3>
+                    <ul>
+                        <li><i class="fas fa-utensils" style="margin-right: 10px;"></i> Dine-In Available</li>
+                        <li><i class="fas fa-chair" style="margin-right: 10px;"></i> Outdoor Seating</li>
+                        <li><i class="fas fa-car" style="margin-right: 10px;"></i> Curbside Pickup</li>
+                        <li><i class="fas fa-box" style="margin-right: 10px;"></i> Takeaway Orders</li>
+                        <li><i class="fas fa-wifi" style="margin-right: 10px;"></i> Free WiFi</li>
+                        <li><i class="fas fa-users" style="margin-right: 10px;"></i> Family Friendly</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Empire Cafe. All rights reserved. | Davenport, Durban</p>
+                <p style="margin-top: 5px;">Prices subject to change. Menu items may vary. Images are for illustration purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const mobileNav = document.getElementById('mobileNav');
+            const isActive = mobileNav.classList.contains('active');
+            
+            // Toggle mobile nav
+            mobileNav.classList.toggle('active');
+            
+            // Change icon
+            const icon = this.querySelector('i');
+            if (isActive) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+                document.body.style.overflow = 'auto';
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+                document.body.style.overflow = 'hidden';
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobileNav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileNav').classList.remove('active');
+                document.getElementById('mobileMenuBtn').querySelector('i').classList.remove('fa-times');
+                document.getElementById('mobileMenuBtn').querySelector('i').classList.add('fa-bars');
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    // Close mobile menu if open
+                    const mobileNav = document.getElementById('mobileNav');
+                    if(mobileNav.classList.contains('active')) {
+                        mobileNav.classList.remove('active');
+                        document.getElementById('mobileMenuBtn').querySelector('i').classList.remove('fa-times');
+                        document.getElementById('mobileMenuBtn').querySelector('i').classList.add('fa-bars');
+                        document.body.style.overflow = 'auto';
+                    }
+                    
+                    // Smooth scroll to target
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add current time to hours section
+        function updateCurrentTime() {
+            const now = new Date();
+            const day = now.getDay();
+            const hours = now.getHours();
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            
+            // Update "Open now" status
+            const openStatus = document.getElementById('openStatus');
+            if(openStatus) {
+                let isOpen = false;
+                
+                // Monday-Thursday: 8am-10pm
+                if (day >= 1 && day <= 4) {
+                    isOpen = hours >= 8 && hours < 22;
+                }
+                // Friday: 8am-11pm
+                else if (day === 5) {
+                    isOpen = hours >= 8 && hours < 23;
+                }
+                // Saturday: 9am-11pm
+                else if (day === 6) {
+                    isOpen = hours >= 9 && hours < 23;
+                }
+                // Sunday: 9am-9pm
+                else if (day === 0) {
+                    isOpen = hours >= 9 && hours < 21;
+                }
+                
+                if(isOpen) {
+                    openStatus.innerHTML = '<i class="fas fa-clock" style="margin-right: 8px;"></i> Open now · Closes soon';
+                    openStatus.style.color = 'var(--primary)';
+                } else {
+                    openStatus.innerHTML = '<i class="fas fa-clock" style="margin-right: 8px;"></i> Closed now · Opens tomorrow';
+                    openStatus.style.color = '#666';
+                }
+            }
+        }
+        
+        // Call once on load
+        updateCurrentTime();
+        
+        // Update time every minute
+        setInterval(updateCurrentTime, 60000);
+        
+        // Add animation to menu items on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe menu items for animation
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(item);
+        });
+        
+        // Fix for iOS Safari viewport height
+        function setVH() {
+            let vh = window.innerHeight * 0.01;
+            document.documentElement.style.setProperty('--vh', `${vh}px`);
+        }
+        
+        setVH();
+        window.addEventListener('resize', setVH);
+        window.addEventListener('orientationchange', setVH);
+    </script>
+</body>
+</html>
